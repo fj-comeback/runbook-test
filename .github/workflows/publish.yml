@@ -38,4 +38,4 @@ jobs:
       - uses: pypa/gh-action-pypi-publish@release/v1
         with:
           print-hash: true
-          repository-url: testpypi  # L3 测试模式：发 TestPyPI
+          repository-url: https://test.pypi.org/legacy/  # L3 测试模式：发 TestPyPI
