@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdk-runbook-test-20261209"
+dynamic = ["version"]
+description = "Runbook 验证用临时包（测试后废弃）"
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://example.com/pdk-runbook-test"
+
+[tool.setuptools.dynamic]
+version = { attr = "pdk_test.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pdk_test = ["py.typed"]
